@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_buscar"
+        android:icon="@drawable/ic_search"
+        android:title="@string/txt_buscar"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="ifRoom|collapseActionView" />
+
+    <item
+        android:id="@+id/action_ocultos"
+        android:title="@string/txt_ver_ocultos"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_nosotros"
+        android:title="@string/txt_nosotros"
+        app:showAsAction="never" />
+</menu>

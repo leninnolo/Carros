@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_primary">#2E5E6E</color>
+    <color name="md_theme_onPrimary">#F5FAFC</color>
+    <color name="md_theme_primaryContainer">#B9DCE8</color>
+    <color name="md_theme_onPrimaryContainer">#143A45</color>
+    <color name="md_theme_secondary">#596368</color>
+    <color name="md_theme_onSecondary">#F7FAFA</color>
+    <color name="md_theme_secondaryContainer">#DCE6EA</color>
+    <color name="md_theme_onSecondaryContainer">#3E4A4F</color>
+    <color name="md_theme_tertiary">#7A5C3A</color>
+    <color name="md_theme_onTertiary">#FFF8F2</color>
+    <color name="md_theme_tertiaryContainer">#F2DCC5</color>
+    <color name="md_theme_onTertiaryContainer">#4A351C</color>
+    <color name="md_theme_error">#A63A3A</color>
+    <color name="md_theme_onError">#FFF7F6</color>
+    <color name="md_theme_errorContainer">#F9DADA</color>
+    <color name="md_theme_onErrorContainer">#5C1212</color>
+    <color name="md_theme_background">#F7FAFB</color>
+    <color name="md_theme_onBackground">#1A2B30</color>
+    <color name="md_theme_surface">#F7FAFB</color>
+    <color name="md_theme_onSurface">#1A2B30</color>
+    <color name="md_theme_surfaceVariant">#DCE7EB</color>
+    <color name="md_theme_onSurfaceVariant">#56666C</color>
+    <color name="md_theme_outline">#74858B</color>
+    <color name="md_theme_outlineVariant">#C2CFD3</color>
+    <color name="md_theme_inverseSurface">#243338</color>
+    <color name="md_theme_inverseOnSurface">#E6EFF2</color>
+    <color name="md_theme_inversePrimary">#9FC8D6</color>
+    <color name="md_theme_surfaceDim">#D8E4E8</color>
+    <color name="md_theme_surfaceBright">#F7FAFB</color>
+    <color name="md_theme_surfaceContainerLowest">#FFFFFF</color>
+    <color name="md_theme_surfaceContainerLow">#F0F5F7</color>
+    <color name="md_theme_surfaceContainer">#EAF1F3</color>
+    <color name="md_theme_surfaceContainerHigh">#E3ECEF</color>
+    <color name="md_theme_surfaceContainerHighest">#DCE7EB</color>
+</resources>

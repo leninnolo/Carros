@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_primary">#9FC8D6</color>
+    <color name="md_theme_onPrimary">#0E3340</color>
+    <color name="md_theme_primaryContainer">#234B58</color>
+    <color name="md_theme_onPrimaryContainer">#D3EDF5</color>
+    <color name="md_theme_secondary">#C0CACC</color>
+    <color name="md_theme_onSecondary">#2A3538</color>
+    <color name="md_theme_secondaryContainer">#3A464A</color>
+    <color name="md_theme_onSecondaryContainer">#DCE6EA</color>
+    <color name="md_theme_tertiary">#E3C7A4</color>
+    <color name="md_theme_onTertiary">#3F2A12</color>
+    <color name="md_theme_tertiaryContainer">#5A4024</color>
+    <color name="md_theme_onTertiaryContainer">#F6E2CC</color>
+    <color name="md_theme_error">#F2B8B5</color>
+    <color name="md_theme_onError">#601417</color>
+    <color name="md_theme_errorContainer">#7D2A2A</color>
+    <color name="md_theme_onErrorContainer">#F9DEDC</color>
+    <color name="md_theme_background">#11191C</color>
+    <color name="md_theme_onBackground">#DEE8EB</color>
+    <color name="md_theme_surface">#11191C</color>
+    <color name="md_theme_onSurface">#DEE8EB</color>
+    <color name="md_theme_surfaceVariant">#3F4B50</color>
+    <color name="md_theme_onSurfaceVariant">#BECACC</color>
+    <color name="md_theme_outline">#889497</color>
+    <color name="md_theme_outlineVariant">#3F4B50</color>
+    <color name="md_theme_inverseSurface">#DEE8EB</color>
+    <color name="md_theme_inverseOnSurface">#2A3538</color>
+    <color name="md_theme_inversePrimary">#2E5E6E</color>
+    <color name="md_theme_surfaceDim">#11191C</color>
+    <color name="md_theme_surfaceBright">#363F42</color>
+    <color name="md_theme_surfaceContainerLowest">#0C1315</color>
+    <color name="md_theme_surfaceContainerLow">#192123</color>
+    <color name="md_theme_surfaceContainer">#1D2528</color>
+    <color name="md_theme_surfaceContainerHigh">#273032</color>
+    <color name="md_theme_surfaceContainerHighest">#323B3E</color>
+</resources>
